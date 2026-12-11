@@ -14,7 +14,6 @@ GameObject:
   - component: {fileID: 5626965720142951066}
   - component: {fileID: 176128502650296215}
   - component: {fileID: 6510453073008873504}
-  - component: {fileID: 106791279127867125}
   m_Layer: 8
   m_Name: Door
   m_TagString: Untagged
@@ -358,19 +357,6 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 0}
---- !u!114 &106791279127867125
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3104239364498061889}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 86a352a5d946a0444bf1f7c9c8a443b3, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Door
-  displayName: Door
 --- !u!1 &4295384149045793592
 GameObject:
   m_ObjectHideFlags: 0
