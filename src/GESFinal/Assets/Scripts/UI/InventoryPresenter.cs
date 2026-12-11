@@ -1,6 +1,8 @@
 using Greed.Containers;
 using Greed.Player;
 using UnityEngine;
+using UnityEngine.InputSystem;
+using UnityEngine.InputSystem.LowLevel;
 
 namespace Greed.UI
 {
@@ -19,8 +21,10 @@ namespace Greed.UI
 
         private void Update()
         {
-            if (input.ClearInventoryToggle())
+            if (Keyboard.current != null && Keyboard.current.tabKey.wasPressedThisFrame)
+            {
                 windowRoot.SetActive(!windowRoot.activeSelf);
+            }
         }
     }
 }

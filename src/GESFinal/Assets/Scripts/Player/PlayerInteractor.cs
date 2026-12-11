@@ -105,6 +105,13 @@ namespace Greed.Player
 
             return GetValidInteractable(hitInfo.collider);
         }
+        private bool SupportsClosestPoint(Collider collider)
+        {
+            return collider is BoxCollider
+                || collider is SphereCollider
+                || collider is CapsuleCollider
+                || (collider is MeshCollider mesh && mesh.convex);
+        }
 
         private IInteractable TryGetNearestTarget()
         {
@@ -128,8 +135,9 @@ namespace Greed.Player
                     continue;
                 }
 
-                Vector3 closestPoint =
-                    hitCollider.ClosestPoint(interactionOrigin);
+                Vector3 closestPoint = SupportsClosestPoint(hitCollider)
+                ? hitCollider.ClosestPoint(interactionOrigin)
+                : hitCollider.bounds.ClosestPoint(interactionOrigin);
 
                 float distance = Vector3.Distance(
                     interactionOrigin,
@@ -153,8 +161,9 @@ namespace Greed.Player
 
             if (target == null || !target.IsAccessible) { return null; }
 
-            Vector3 closestPoint =
-                targetCollider.ClosestPoint(controller.bounds.center);
+            Vector3 closestPoint = SupportsClosestPoint(targetCollider)
+                ? targetCollider.ClosestPoint(controller.bounds.center)
+                : targetCollider.bounds.ClosestPoint(controller.bounds.center);
 
             float distance = Vector3.Distance(
                 controller.bounds.center,
