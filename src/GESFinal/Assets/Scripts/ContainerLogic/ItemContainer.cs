@@ -1,5 +1,4 @@
 using Greed.Items;
-using PlasticPipe.PlasticProtocol.Messages;
 using System;
 
 namespace Greed.Containers
@@ -132,7 +131,7 @@ namespace Greed.Containers
 
             int remaining = quantity;
 
-            for (int i = 9; i < slots.Length && remaining > 0; i++)
+            for (int i = 0; i < slots.Length && remaining > 0; i++)
             {
                 ItemInstance slot = slots[i];
                 if (slot == null || slot.Definition != definition) { continue; }

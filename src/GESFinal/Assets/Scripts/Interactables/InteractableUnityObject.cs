@@ -12,10 +12,8 @@ namespace Greed.Interaction
 
         public float InteractDuration => interactDuration;
         public virtual bool IsAccessible => true;
-        public string InteractionPrompt => interactionPrompt;
+        public virtual string InteractionPrompt => interactionPrompt;
         public Sprite Icon => icon;
-
-        private BoxCollider interactionCollider;
         public abstract void Interact(GameObject interactor);
     }
 }

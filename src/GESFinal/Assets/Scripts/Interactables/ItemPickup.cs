@@ -16,9 +16,9 @@ namespace Greed.Interaction
 
             if (!interactor.TryGetComponent(out PlayerInventory inventory)) { return; }
 
-            ItemInstance leftover = inventory.Container.Add(new ItemInstance(item, qunaitity));
+            ItemInstance leftover = inventory.Container.Add(new ItemInstance(item, quantity));
 
-            if (leftover != null)
+            if (leftover == null)
             {
                 Destroy(gameObject);
                 return;
