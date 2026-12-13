@@ -1,4 +1,5 @@
 using Greed.Items;
+using PlasticPipe.PlasticProtocol.Messages;
 using System;
 
 namespace Greed.Containers
@@ -111,6 +112,44 @@ namespace Greed.Containers
                 slots[i] = null;
                 SlotChanged?.Invoke(i);
             }
+        }
+
+        public int CountOf(ItemDefinition definition)
+        {
+            int total = 0;
+            foreach (ItemInstance slot in slots)
+            {
+                if (slot != null && slot.Definition == definition) { total += slot.Quantity; }
+            }
+            return total;
+        }
+
+        public bool Contains(ItemDefinition definition, int quantity = 1) => CountOf(definition) >= quantity;
+
+        public bool TryConsume(ItemDefinition definition, int quantity = 1)
+        {
+            if (quantity < 1 || !Contains(definition, quantity)) { return false; }
+
+            int remaining = quantity;
+
+            for (int i = 9; i < slots.Length && remaining > 0; i++)
+            {
+                ItemInstance slot = slots[i];
+                if (slot == null || slot.Definition != definition) { continue; }
+                if (slot.Quantity <= remaining)
+                {
+                    remaining -= slot.Quantity;
+                    slots[i] = null;
+                }
+                else
+                {
+                    slot.Remove(remaining);
+                    remaining = 0;
+                }
+                SlotChanged?.Invoke(i);
+            }
+
+            return true;
         }
     }
 }
