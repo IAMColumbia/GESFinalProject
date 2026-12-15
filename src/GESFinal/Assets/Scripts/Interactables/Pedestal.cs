@@ -1,9 +1,7 @@
 using Greed.Containers;
 using Greed.Interaction;
 using Greed.Items;
-using PlasticPipe.PlasticProtocol.Client.Proxies;
 using UnityEngine;
-using UnityEngine.InputSystem.LowLevel;
 
 namespace Greed.Interaction
 {
