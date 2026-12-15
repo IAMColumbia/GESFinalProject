@@ -9,6 +9,7 @@ namespace Greed.Interaction
         [Header("Pickup")]
         [SerializeField] private ItemDefinition item;
         [SerializeField] private int quantity = 1;
+        [SerializeField] private bool destroyOnPickup = true;
 
         public override void Interact(GameObject interactor)
         {
@@ -20,7 +21,10 @@ namespace Greed.Interaction
 
             if (leftover == null)
             {
-                Destroy(gameObject);
+                if (destroyOnPickup)
+                {
+                    Destroy(gameObject);
+                }
                 return;
             }
 
