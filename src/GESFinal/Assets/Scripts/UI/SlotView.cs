@@ -15,18 +15,22 @@ namespace Greed.UI
     {
         [SerializeField] private Image icon;
         [SerializeField] private TMP_Text quantityText;
+        [SerializeField] private GameObject selectionHighlight;
 
         private ItemContainer container;
         private DragVisual dragVisual;
+        private SlotSelection selection;
 
         public int Index { get; private set; }
 
-        public void Initialize(ItemContainer owner, int index, DragVisual visual)
+        public void Initialize(ItemContainer owner, int index, DragVisual visual, SlotSelection slotSelection)
         {
 
             container = owner;
             dragVisual = visual;
             Index = index;
+            selection = slotSelection;
+            SetSelected(false);
             Render(null);
         }
 
@@ -61,6 +65,12 @@ namespace Greed.UI
             if (source == null) { return; }
 
             source.container.TryMove(source.Index, container, Index);
+        }
+        public void SetSelected(bool selected) => selectionHighlight.SetActive(selected);
+        public void OnPointerClick(PointerEventData eventData)
+        {
+            if (eventData.button != PointerEventData.InputButton.Left) { return; }
+            selection.Select(container, Index);
         }
     }
 }

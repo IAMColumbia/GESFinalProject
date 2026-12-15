@@ -13,6 +13,7 @@ namespace Greed.UI
         [SerializeField] private SlotView slotPrefab;
         [SerializeField] private Transform slotParent;
         [SerializeField] private DragVisual dragVisual;
+        [SerializeField] private SlotSelection selection;
 
         private List<SlotView> slotViews = new List<SlotView>();
         private ItemContainer boundContainer;
@@ -25,20 +26,29 @@ namespace Greed.UI
             for (int i = 0; i < container.Capacity; i++)
             {
                 SlotView slot = Instantiate(slotPrefab, slotParent);
-                slot.Initialize(boundContainer, i, dragVisual);
+                slot.Initialize(boundContainer, i, dragVisual, selection);
                 slot.Render(container.GetItemAt(i));
                 slotViews.Add(slot);
             }
             container.SlotChanged += HandleSlotChanged;
+            selection.SelectionChanged += RefreshHighlights;
         }
 
         public void Unbind()
         {
             if (boundContainer != null)
             {
-                boundContainer.SlotChanged -= HandleSlotChanged; // prevent a closed chest from pushing updates
+                boundContainer.SlotChanged -= HandleSlotChanged;
+
+                if (selection != null)
+                {
+                    selection.SelectionChanged -= RefreshHighlights;
+                    selection.ClearIfFrom(boundContainer); // a closed window can't keep a selection
+                }
+
                 boundContainer = null;
             }
+
             foreach (SlotView slot in slotViews) { Destroy(slot.gameObject); }
             slotViews.Clear();
         }
@@ -49,5 +59,13 @@ namespace Greed.UI
         }
 
         private void OnDestroy() => Unbind();
+
+        private void RefreshHighlights()
+        {
+            for (int i = 0; i < slotViews.Count; i++)
+            {
+                slotViews[i].SetSelected(selection.IsSelected(boundContainer, i));
+            }
+        }
     }
 }
