@@ -11,7 +11,9 @@ namespace Greed.Items
         [SerializeField] private string displayName;
         [SerializeField] private Sprite icon;
         [SerializeField] private int maxStackSize;
+        [SerializeField, TextArea(2, 6)] private string description;
 
+        public string Description => description;
         public string Id => id;
         public string DisplayName => displayName;
         public Sprite Icon => icon;
