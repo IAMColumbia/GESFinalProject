@@ -1,11 +1,27 @@
 # GESFinal-Proj
 
-Game engine hw
+Game Engine Scripting Final - Max Cross
+
+
+Much of the building of internal logic was done at a separate location before this repository was created for cleanliness' sake. That can be found here:
+https://github.com/IAMColumbia/cross-test-project.git 
+
+
+Borrowed Asset Documentation can be found in credits.md next to this file.
+
+Full documentation of code is currently missing.
+
+
+
+Much of the internal logic got frankensteined from another final project of mine, called Greed, where similar logic was shared. That can be found here:
+https://github.com/IAMColumbia/Prog-Final-Greed.git
+
+
 
 
 
 Gone Home Style Game - Medieval Edition!
-Walkthrough idea:
+Walkthrough idea (NOT fully implemented, was for in-class assignment):
 
 1. Spawn in prison
 2. See the key-cannot reach.
