@@ -12880,11 +12880,17 @@ PrefabInstance:
       objectReference: {fileID: 258574058}
     - target: {fileID: 4776687334274102336, guid: 480e589af983df142912c2ddcd9ba170, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5758322857696470516, guid: 480e589af983df142912c2ddcd9ba170, type: 3}
       propertyPath: m_Name
       value: UI
+      objectReference: {fileID: 0}
+    - target: {fileID: 6030083683375847980, guid: 480e589af983df142912c2ddcd9ba170, type: 3}
+      propertyPath: m_text
+      value: "GES Walking Sim Game Final \n\nGOAL: Escape through the southmost staircase.
+        \n\nWASD: Move      \nSpace: Jump      \nShift: Sprint\nTap E: Interact (stand
+        still until it finishes)\nTab / I: Inventory\n\n\nH: Show or hide this panel"
       objectReference: {fileID: 0}
     - target: {fileID: 6983783367864153295, guid: 480e589af983df142912c2ddcd9ba170, type: 3}
       propertyPath: m_MoveAction
