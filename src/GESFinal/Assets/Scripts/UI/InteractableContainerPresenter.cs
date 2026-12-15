@@ -8,7 +8,7 @@ using UnityEngine.UI;
 namespace Greed.UI
 {
     /// <summary>
-    /// Presenter for a container window for interactables like chests.
+    /// Presenter for a container window for interactables, like chests.
     /// Handles the coupling of interaction and inventory systems with the UI.
     /// Should live on a persistent UI root object like a Canvas.
     /// </summary>

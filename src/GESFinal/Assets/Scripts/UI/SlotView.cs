@@ -11,7 +11,7 @@ using Image = UnityEngine.UI.Image;
 
 namespace Greed.UI
 {
-    public class SlotView : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDragHandler, IDropHandler
+    public class SlotView : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDragHandler, IDropHandler, IPointerClickHandler
     {
         [SerializeField] private Image icon;
         [SerializeField] private TMP_Text quantityText;

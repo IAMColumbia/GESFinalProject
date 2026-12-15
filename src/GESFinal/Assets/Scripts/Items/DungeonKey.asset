@@ -16,3 +16,4 @@ MonoBehaviour:
   displayName: Dungeon Key
   icon: {fileID: 21300000, guid: 7bc16db0ce271ab44a2b9b2922d11e48, type: 3}
   maxStackSize: 1
+  description: A rusty old key. Who knows how long it's been here.
