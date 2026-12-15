@@ -231,7 +231,7 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 5329224918990560007, guid: 05cb2926257b2cb951be8195a3c58c74, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1461741718209377}
+      addedObject: {fileID: 5116268759347620086}
   m_SourcePrefab: {fileID: 100100000, guid: 05cb2926257b2cb951be8195a3c58c74, type: 3}
 --- !u!4 &4327445509416722124 stripped
 Transform:
@@ -243,7 +243,7 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 5329224918990560007, guid: 05cb2926257b2cb951be8195a3c58c74, type: 3}
   m_PrefabInstance: {fileID: 3720974128977752758}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1461741718209377
+--- !u!114 &5116268759347620086
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -252,6 +252,12 @@ MonoBehaviour:
   m_GameObject: {fileID: 8815439571005516209}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 86a352a5d946a0444bf1f7c9c8a443b3, type: 3}
+  m_Script: {fileID: 11500000, guid: de1bb7fe363919e4a9312c27a5311614, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Door
+  m_EditorClassIdentifier: Greed.Runtime::Greed.World.Interactables.Door
+  interactDuration: 2
+  interactionPrompt: Interact
+  icon: {fileID: 0}
+  locked: 0
+  requiredKey: {fileID: 0}
+  consumeKey: 1

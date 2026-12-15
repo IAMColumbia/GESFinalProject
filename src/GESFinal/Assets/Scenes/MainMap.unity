@@ -936,29 +936,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7154754886225025704, guid: 45746925d7c5e3adc21ff401c4a2f514, type: 3}
   m_PrefabInstance: {fileID: 74469214}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &88860777 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 7408670346628967598, guid: be13c1ca4b8b4f44a97b4fb864982650, type: 3}
-  m_PrefabInstance: {fileID: 5873840025626662459}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &88860783
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 88860777}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: de1bb7fe363919e4a9312c27a5311614, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Greed.Runtime::Greed.World.Interactables.Door
-  interactDuration: 2
-  interactionPrompt: Interact
-  icon: {fileID: 0}
-  locked: 1
-  requiredKey: {fileID: 11400000, guid: d0cee28aa2189fc41bd9c19c072412e1, type: 2}
-  consumeKey: 1
 --- !u!1001 &89153835
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7021,6 +6998,11 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 8459149463854987662, guid: 64d68a05d9cb957cda3ce68ec4788a36, type: 3}
   m_PrefabInstance: {fileID: 721904406}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &723400116 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6754740660341505621, guid: be13c1ca4b8b4f44a97b4fb864982650, type: 3}
+  m_PrefabInstance: {fileID: 1634302484}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &723730518
 PrefabInstance:
@@ -17761,11 +17743,11 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 0}
+    m_TransformParent: {fileID: 1857958794}
     m_Modifications:
     - target: {fileID: 5551985762651320375, guid: be13c1ca4b8b4f44a97b4fb864982650, type: 3}
       propertyPath: m_Name
-      value: WoodDoorAndFrame (1)
+      value: WoodDoorAndFrame2
       objectReference: {fileID: 0}
     - target: {fileID: 6754740660341505621, guid: be13c1ca4b8b4f44a97b4fb864982650, type: 3}
       propertyPath: m_LocalPosition.x
@@ -20613,6 +20595,8 @@ Transform:
   - {fileID: 98364632}
   - {fileID: 230144923}
   - {fileID: 612693885}
+  - {fileID: 2051818722}
+  - {fileID: 723400116}
   m_Father: {fileID: 1112102675}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1871322868
@@ -23739,6 +23723,11 @@ Transform:
   - {fileID: 1520614600}
   m_Father: {fileID: 1112102675}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!4 &2051818722 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6754740660341505621, guid: be13c1ca4b8b4f44a97b4fb864982650, type: 3}
+  m_PrefabInstance: {fileID: 5873840025626662459}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2053687618
 GameObject:
   m_ObjectHideFlags: 0
@@ -24736,29 +24725,9 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 3076846589473519954, guid: 624df20afa244674b94fa8f0c746c223, type: 3}
-      propertyPath: m_Convex
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 6041306918891397069, guid: 624df20afa244674b94fa8f0c746c223, type: 3}
       propertyPath: m_Name
       value: rust_key
-      objectReference: {fileID: 0}
-    - target: {fileID: 6041306918891397069, guid: 624df20afa244674b94fa8f0c746c223, type: 3}
-      propertyPath: m_Layer
-      value: 8
-      objectReference: {fileID: 0}
-    - target: {fileID: 8893175185913373883, guid: 624df20afa244674b94fa8f0c746c223, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 8893175185913373883, guid: 624df20afa244674b94fa8f0c746c223, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 8893175185913373883, guid: 624df20afa244674b94fa8f0c746c223, type: 3}
-      propertyPath: m_LocalScale.z
-      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 8893175185913373883, guid: 624df20afa244674b94fa8f0c746c223, type: 3}
       propertyPath: m_LocalPosition.x
@@ -24803,44 +24772,19 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 6041306918891397069, guid: 624df20afa244674b94fa8f0c746c223, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 4920748451354661741}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 624df20afa244674b94fa8f0c746c223, type: 3}
---- !u!1 &4920748451354661740 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 6041306918891397069, guid: 624df20afa244674b94fa8f0c746c223, type: 3}
-  m_PrefabInstance: {fileID: 4920748451354661739}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &4920748451354661741
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4920748451354661740}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 51d670803aa0ace44b566522595dfe8b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Greed.Runtime::Greed.Interaction.ItemPickup
-  interactDuration: 0.5
-  interactionPrompt: Pickup Key
-  icon: {fileID: 0}
-  item: {fileID: 11400000, guid: d0cee28aa2189fc41bd9c19c072412e1, type: 2}
-  quantity: 1
 --- !u!1001 &5873840025626662459
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 0}
+    m_TransformParent: {fileID: 1857958794}
     m_Modifications:
     - target: {fileID: 5551985762651320375, guid: be13c1ca4b8b4f44a97b4fb864982650, type: 3}
       propertyPath: m_Name
-      value: WoodDoorAndFrame
+      value: WoodDoorAndFrame1
       objectReference: {fileID: 0}
     - target: {fileID: 6754740660341505621, guid: be13c1ca4b8b4f44a97b4fb864982650, type: 3}
       propertyPath: m_LocalPosition.x
@@ -24882,22 +24826,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 290446596123646901, guid: be13c1ca4b8b4f44a97b4fb864982650, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 7408670346628967598, guid: be13c1ca4b8b4f44a97b4fb864982650, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 88860783}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: be13c1ca4b8b4f44a97b4fb864982650, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
   - {fileID: 1112102675}
-  - {fileID: 5873840025626662459}
-  - {fileID: 1634302484}
   - {fileID: 782422225}
   - {fileID: 2013139136}
   - {fileID: 108838961}

@@ -82,14 +82,14 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5551985762651320375}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0.70710677, z: -0, w: 0.7071068}
+  m_LocalRotation: {x: 0, y: -0.7071068, z: 0, w: 0.7071068}
   m_LocalPosition: {x: -6, y: 0, z: -4}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 3592109231936204998}
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -90, z: 0}
 --- !u!33 &54754903585314156
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -231,7 +231,7 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 201504828613282984, guid: fa8d0a909fe0940970bb00cf84d35b86, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 290446596123646901}
+      addedObject: {fileID: 518957442765770385}
   m_SourcePrefab: {fileID: 100100000, guid: fa8d0a909fe0940970bb00cf84d35b86, type: 3}
 --- !u!4 &4359163944238897589 stripped
 Transform:
@@ -243,7 +243,7 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 201504828613282984, guid: fa8d0a909fe0940970bb00cf84d35b86, type: 3}
   m_PrefabInstance: {fileID: 7213361425556660230}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &290446596123646901
+--- !u!114 &518957442765770385
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -252,6 +252,12 @@ MonoBehaviour:
   m_GameObject: {fileID: 7408670346628967598}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 86a352a5d946a0444bf1f7c9c8a443b3, type: 3}
+  m_Script: {fileID: 11500000, guid: de1bb7fe363919e4a9312c27a5311614, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Door
+  m_EditorClassIdentifier: Greed.Runtime::Greed.World.Interactables.Door
+  interactDuration: 2
+  interactionPrompt: Interact
+  icon: {fileID: 0}
+  locked: 1
+  requiredKey: {fileID: 11400000, guid: d0cee28aa2189fc41bd9c19c072412e1, type: 2}
+  consumeKey: 1
